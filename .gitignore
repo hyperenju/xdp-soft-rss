@@ -1,0 +1,43 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+xdp_soft_rss
+
+# Go module
+/bin/
+build/
+dist/
+*.out
+
+# Go test cache
+*.test
+*.cover
+.gocache/
+.gomodcache/
+.gopath/
+.ccache/
+.ccache-tmp/
+
+# eBPF build artifacts (libbpf / cilium-ebpf)
+*.o
+*.bpf.o
+*_bpfel.go
+*_bpfeb.go
+*_bpfel.o
+*_bpfeb.o
+
+# C build temp files
+*.d
+*.bpf.c.tmp
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo*
+
+# Local agent instructions (do not publish)
+AGENTS.md
